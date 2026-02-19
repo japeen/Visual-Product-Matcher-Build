@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+torchvision
+pillow
+scikit-learn
+python-multipart
+requests
+numpy
